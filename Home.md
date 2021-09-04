@@ -29,3 +29,14 @@ Only if last_commit is different from the new last commit of the repo, is a new 
 Only main branches are taken into account.
 
 
+How should that yaml file look?
+Well, like so:
+
+- validate
+  - tool: <name_of_tool>
+  - args: <args>
+  - files: <list of files, comma separated
+- build:
+  - tool: <name_of_tool>
+  - args: <args>
+  - files: <list of files, comma separated
