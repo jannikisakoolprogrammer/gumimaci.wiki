@@ -40,3 +40,5 @@ Well, like so:
   - tool: <name_of_tool>
   - args: <args>
   - files: <list of files, comma separated
+- release:
+  - name: <name_of_target_incl_placeholders>
