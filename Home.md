@@ -42,3 +42,9 @@ Well, like so:
   - files: <list of files, comma separated
 - release:
   - name: <name_of_target_incl_placeholders>
+
+What we need on the server side, is a scheduler, that creates entries in the table "queue":
+- name of repo
+- last commit
+
+The scheduler runs every minute (for now)
